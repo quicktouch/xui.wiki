@@ -1,1 +1,1 @@
-Welcome to the xui wiki!
+学习swiftUI
